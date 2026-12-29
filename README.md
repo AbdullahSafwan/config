@@ -7,6 +7,8 @@ This repository contains various configuration files for different tools and app
 ### `g551vw`
 Configuration files specific to the ASUS G551VW laptop, including ALSA audio settings.
 
+sudo systemd-tmpfiles --create /etc/tmpfiles.d/no-turbo.conf
+
 ### `mpv`
 MPV media player scripts for various functionalities, such as auto-subtitles, chapter listing, and YouTube search.
 
